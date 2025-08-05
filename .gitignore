@@ -1,0 +1,52 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+build/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.sw?
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# IntelliJ
+out/
+
+# Spring Boot
+spring-boot-devtools.properties
+
+# Test reports
+/test-output/
+/surefire-reports/
+/jacoco.exec
+
+# Environment files
+.env
+*.local
+
+# Others
+node_modules/
